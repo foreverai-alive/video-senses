@@ -1,0 +1,5 @@
+numpy
+Pillow
+# Optional, for OCR + face detection gates:
+onnxruntime
+rapidocr-onnxruntime

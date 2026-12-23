@@ -1,0 +1,18 @@
+# 1. measure
+python3 scripts/watch.py in.mp4 --out watch/
+python3 scripts/senses.py in.mp4 --out watch/ --ocr --faces --lang eng
+
+# 2. calibrate once on your own footage
+python3 scripts/senses.py --selftest
+
+# 3. write the reading from templates/reading.md
+
+# 4. gate it
+python3 checks/verify.py watch/reading.md --watch watch/ --spot 3
+
+# 5. score a new version against the benchmark
+bash bench/make-bench.sh
+python3 scripts/senses.py --bench bench/
+
+# 6. compare two cuts of the same edit
+python3 scripts/senses.py cut-a.mp4 --compare cut-b.mp4

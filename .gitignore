@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+vendor/
+bench/*.mp4
+watch/
+*-watch/
+*.mp4

@@ -1,0 +1,31 @@
+{
+  "static.mp4": {
+    "lang": "eng",
+    "cuts": 0,
+    "cuts_tol": 0,
+    "speech_share": 0.0,
+    "pan_trusted": true
+  },
+  "pan-right.mp4": {
+    "lang": "eng",
+    "cuts": 0,
+    "cuts_tol": 0,
+    "pan_trusted": true
+  },
+  "cut-on-beat.mp4": {
+    "lang": "eng",
+    "cuts": 8,
+    "cuts_tol": 1,
+    "beat_fraction_min": 0.6
+  },
+  "speech-english.mp4": {
+    "lang": "eng",
+    "speech_share": 0.7
+  },
+  "flash-card.mp4": {
+    "lang": "eng",
+    "cuts": 2,
+    "cuts_tol": 1,
+    "ocr_texts_min": 1
+  }
+}
